@@ -16,7 +16,7 @@ Answer: ${answer}`.slice(0, 4000);
         method: 'POST',
         headers: {
           'content-type': 'application/json',
-          authorization: `Bearer ${env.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}`
+          
         },
         body: JSON.stringify({ model: 'gpt-6-luna', input: prompt, max_output_tokens: 2000 })
       });
